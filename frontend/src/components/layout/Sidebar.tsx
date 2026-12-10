@@ -8,7 +8,6 @@ import {
     Clock,
     MapPin,
     Activity,
-    FileText,
     ShieldCheck,
     CreditCard
 } from 'lucide-react';
@@ -28,8 +27,7 @@ export const navLinks: NavLink[] = [
     { href: '/dashboard/activity', label: 'Aktywność', icon: Activity, roles: ['admin', 'manager'] },
     { href: '/dashboard/entries', label: 'Ewidencja Czasu', icon: Clock, roles: ['admin', 'manager'] },
     { href: '/dashboard/projects', label: 'Projekty', icon: FolderKanban, moduleCode: 'projects', roles: ['admin', 'manager'] },
-    // Raporty (przeniesione z Effixy) są wyłączone dla klientów - dostęp tylko dla super_admin
-    { href: '/dashboard/reports', label: 'Raporty', icon: FileText, moduleCode: 'reports', roles: ['super_admin'] },
+    // Raporty (przeniesione z Effixy) są wyłączone w całym Dolapp - bez przycisku dla żadnej roli
     { href: '/dashboard/users', label: 'Użytkownicy', icon: Users, roles: ['admin', 'manager'] },
     { href: '/dashboard/locations', label: 'Kody Ogólne', icon: MapPin, moduleCode: 'geolocation', roles: ['admin', 'manager'] },
     {
